@@ -49,7 +49,7 @@ Point the custom domain at the Pages project when you are ready.
 
 `video` can be a YouTube URL, a Vimeo URL, or a file like `/videos/ls-mockup.mp4`.
 
-Replace the generated truck photos with real shop shots before you treat the site as live inventory. Update Instagram and email first — those are the buy buttons.
+Replace the generated truck photos with real shop shots before you treat the site as live inventory. Merch checks out on the site. Email the shop for parts inquiries.
 
 ## SEO without ads
 

@@ -4,7 +4,7 @@ import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import Card from "../components/Card.astro";
 import { site } from "../data/site";
-import { builds, merch, parts } from "../data/catalog";
+import { builds, merch, visibleParts } from "../data/catalog";
 import { getUpdates } from "../lib/projects";
 import { formatDate } from "../lib/format";
 
@@ -174,10 +174,11 @@ const latestUpdates = (await getUpdates()).slice(0, 3);
         </div>
         <div class="product-grid">
           {
-            parts.slice(0, 3).map((item) => (
+            visibleParts.slice(0, 3).map((item) => (
               <a class="product" href={`/parts/${item.slug}`}>
                 <img src={item.cover} alt={`${item.title} for Chevrolet C10`} width="800" height="800" loading="lazy" />
                 <div class="product-body">
+                  {item.status === "coming-soon" && <span class="kicker">Coming soon</span>}
                   <h3>{item.title}</h3>
                   <p>{item.fits}</p>
                   <span class="price">{item.price}</span>

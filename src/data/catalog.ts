@@ -41,6 +41,9 @@ export type Part = {
   cover: string;
   summary: string;
   details: string;
+  /** When true, the part stays in the catalog but is omitted from public listings and pages. */
+  hidden?: boolean;
+  status?: "available" | "coming-soon";
 };
 
 export type Merch = {
@@ -286,6 +289,19 @@ export const listings: SaleListing[] = [
 
 export const parts: Part[] = [
   {
+    slug: "pdm",
+    title: "K-TECH PDM",
+    price: "Contact for pricing",
+    fits: "Custom C10 / restomod electrical",
+    cover: "/images/parts/pdm-main-v2.png",
+    summary:
+      "Shop-designed solid-state power distribution module for custom C10 and restomod electrical.",
+    details:
+      "The K-TECH PDM (Main V2) is a solid-state power distribution module for lighting, wipers, horn, and accessories. Outputs cover low and high beam, park, fog, front turns, wiper low and high, washer, horn, rear brake/turn, CHMSL, tails, dome, dash, cab accessory, a spare, and three 10 A AUX circuits. Turn and hazard flashing is handled in firmware, so LED lighting does not need load resistors. The harness lands on a 48-pin TE Deutsch DT13 header; battery and ground use M6 and M5 studs so they cannot be swapped. CAN on the same header talks to the K-TECH door and window module and future expansion modules. The board is sized for a TE EEC-5X650B enclosure (127 × 165.1 mm). Coming soon — contact the shop for pricing and fitment.",
+    status: "coming-soon",
+  },
+
+  {
     slug: "67-72-tailgate-latch",
     title: "67–72 C10 tailgate latch kit",
     price: "$425",
@@ -294,7 +310,8 @@ export const parts: Part[] = [
     summary:
       "Billet latch kit so the tailgate shuts like a door, not a farm implement.",
     details:
-      "CNC machined hardware for 67–72 GM trucks. Replaces tired factory latches with a kit you can actually adjust. Finish options on request. Email or Instagram to order — we ship.",
+      "CNC machined hardware for 67–72 GM trucks. Replaces tired factory latches with a kit you can actually adjust. Finish options on request.",
+    hidden: true,
   },
   {
     slug: "bed-floor-hinges",
@@ -306,17 +323,19 @@ export const parts: Part[] = [
       "Hinges for a raised or one-piece bed floor. Made here, not drop-shipped from a catalog.",
     details:
       "If you are running a smooth bed floor or a hinged setup over tanks and bags, these are the hinges. Machined in billet, sold as a pair. Tell us the bed year and floor style when you order.",
+    hidden: true,
   },
   {
     slug: "ls-swap-crossmember",
     title: "C10 LS swap crossmember",
-    price: "Inquire",
+    price: "Coming soon",
     fits: "60–72 and 73–87 C10",
     cover: "/images/builds/engine-bay-ls.png",
     summary:
       "Crossmember and mount package for an LS that sits where it should.",
     details:
-      "We do not sell a mystery Amazon crossmember. This is the mount package we use on shop LS swaps. Call out your year, trans, and oil pan and we will confirm fitment before you buy.",
+      "Coming soon. This is the mount package we use on shop LS swaps, not a mystery Amazon crossmember. Email the shop with your year, trans, and oil pan if you want to be notified when it is available.",
+    status: "coming-soon",
   },
   {
     slug: "cab-mount-kit",
@@ -328,6 +347,7 @@ export const parts: Part[] = [
       "New cab mounts so the cab does not rock like a porch swing.",
     details:
       "Poly or rubber, your call. A cheap part that changes how the whole truck feels. Pair it with a body bushing kit if the rest of the truck is equally tired.",
+    hidden: true,
   },
 ];
 
@@ -400,6 +420,9 @@ export function getListing(slug: string) {
 export function getPart(slug: string) {
   return parts.find((item) => item.slug === slug);
 }
+
+/** Parts shown on the site. Hidden items remain in `parts` for later. */
+export const visibleParts = parts.filter((item) => !item.hidden);
 
 export function getMerch(slug: string) {
   return merch.find((item) => item.slug === slug);
