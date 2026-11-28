@@ -3,6 +3,7 @@ import Base from "../layouts/Base.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import { merch } from "../data/catalog";
+import ProductImage from "../components/ProductImage.astro";
 import { site } from "../data/site";
 ---
 
@@ -29,11 +30,10 @@ import { site } from "../data/site";
           const oneSize = item.sizes.length === 1;
           return (
             <article class="product" data-merch-slug={item.slug}>
-              <img
+              <ProductImage
                 src={item.cover}
                 alt={`${item.title} K-TECH Speedshop merch`}
-                width="800"
-                height="800"
+                kind="card"
                 loading="lazy"
               />
               <div class="product-body">

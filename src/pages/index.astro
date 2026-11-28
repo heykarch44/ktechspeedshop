@@ -7,6 +7,7 @@ import { site } from "../data/site";
 import { builds, merch, visibleParts } from "../data/catalog";
 import { getUpdates } from "../lib/projects";
 import { formatDate } from "../lib/format";
+import ProductImage from "../components/ProductImage.astro";
 
 const featured = builds.filter((b) => b.featured).slice(0, 3);
 const latestUpdates = (await getUpdates()).slice(0, 3);
@@ -15,16 +16,16 @@ const latestUpdates = (await getUpdates()).slice(0, 3);
 <Base
   title="K-TECH Speedshop | Custom C10 Builds, Parts & Merch"
   description="K-TECH Speedshop builds custom Chevrolet C10 trucks and C10 parts. See completed builds, projects for sale, shop merch, and start a restomod."
-  image="/images/builds/orng-hero-3.png"
+  image="/images/builds/orng-hero-3.jpg"
 >
   <Header />
   <main id="main">
     <section class="hero">
-      <img
-        src="/images/builds/orng-hero-3.png"
+      <ProductImage
+        src="/images/builds/orng-hero-3.jpg"
         alt="1985 Chevrolet C10 ORNG, slammed satin copper squarebody built by K-TECH Speedshop"
-        width="2400"
-        height="1350"
+        kind="banner"
+        loading="eager"
         fetchpriority="high"
       />
       <div class="hero-copy">
@@ -150,7 +151,7 @@ const latestUpdates = (await getUpdates()).slice(0, 3);
           {
             merch.map((item) => (
               <a class="product" href="/shop">
-                <img src={item.cover} alt={`${item.title} from K-TECH Speedshop`} width="800" height="800" loading="lazy" />
+                <ProductImage src={item.cover} alt={`${item.title} from K-TECH Speedshop`} kind="card" loading="lazy" />
                 <div class="product-body">
                   <h3>{item.title}</h3>
                   <p>{item.summary}</p>
@@ -176,7 +177,7 @@ const latestUpdates = (await getUpdates()).slice(0, 3);
           {
             visibleParts.slice(0, 3).map((item) => (
               <a class="product" href={`/parts/${item.slug}`}>
-                <img src={item.cover} alt={`${item.title} for Chevrolet C10`} width="800" height="800" loading="lazy" />
+                <ProductImage src={item.cover} alt={`${item.title} for Chevrolet C10`} kind="card" loading="lazy" />
                 <div class="product-body">
                   {item.status === "coming-soon" && <span class="kicker">Coming soon</span>}
                   <h3>{item.title}</h3>

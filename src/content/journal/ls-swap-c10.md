@@ -22,4 +22,4 @@ An LS in a C10 is not exotic anymore. Doing it so the truck drives, cools, and s
 
 Clearance for the oil pan. Driveshaft angles after the truck is at ride height — especially on air. Exhaust that does not toast the cab. A pedal box and steering shaft that still work after the motor is in.
 
-If you already bought a “universal” swap kit, send photos before you weld mounts. [We build LS C10s in-house](/builds) and sell the [crossmember package we actually use](/parts/ls-swap-crossmember).
+If you already bought a “universal” swap kit, send photos before you weld mounts. [We build LS C10s in-house](/builds) and sell the [Full Drop Crossmember we actually use](/parts/full-drop-crossmember).

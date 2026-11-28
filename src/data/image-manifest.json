@@ -1,0 +1,236 @@
+{
+  "/images/builds/hero-c10.png": {
+    "src": "/images/opt/hero-c10-1536.jpg",
+    "original": "/images/builds/hero-c10.png",
+    "width": 1536,
+    "height": 1024,
+    "nativeWidth": 1536,
+    "nativeHeight": 1024,
+    "webpSrcset": "/images/opt/hero-c10-480.webp 480w, /images/opt/hero-c10-800.webp 800w, /images/opt/hero-c10-1200.webp 1200w, /images/opt/hero-c10-1536.webp 1536w"
+  },
+  "/images/builds/engine-bay-ls.png": {
+    "src": "/images/opt/engine-bay-ls-1536.jpg",
+    "original": "/images/builds/engine-bay-ls.png",
+    "width": 1536,
+    "height": 1024,
+    "nativeWidth": 1536,
+    "nativeHeight": 1024,
+    "webpSrcset": "/images/opt/engine-bay-ls-480.webp 480w, /images/opt/engine-bay-ls-800.webp 800w, /images/opt/engine-bay-ls-1200.webp 1200w, /images/opt/engine-bay-ls-1536.webp 1536w"
+  },
+  "/images/builds/69-patina.png": {
+    "src": "/images/opt/69-patina-1536.jpg",
+    "original": "/images/builds/69-patina.png",
+    "width": 1536,
+    "height": 1024,
+    "nativeWidth": 1536,
+    "nativeHeight": 1024,
+    "webpSrcset": "/images/opt/69-patina-480.webp 480w, /images/opt/69-patina-800.webp 800w, /images/opt/69-patina-1200.webp 1200w, /images/opt/69-patina-1536.webp 1536w"
+  },
+  "/images/builds/72-orange.png": {
+    "src": "/images/opt/72-orange-1536.jpg",
+    "original": "/images/builds/72-orange.png",
+    "width": 1536,
+    "height": 1024,
+    "nativeWidth": 1536,
+    "nativeHeight": 1024,
+    "webpSrcset": "/images/opt/72-orange-480.webp 480w, /images/opt/72-orange-800.webp 800w, /images/opt/72-orange-1200.webp 1200w, /images/opt/72-orange-1536.webp 1536w"
+  },
+  "/images/builds/orng-card-3.jpg": {
+    "src": "/images/opt/orng-card-3-2560.jpg",
+    "original": "/images/builds/orng-card-3.jpg",
+    "width": 2560,
+    "height": 1920,
+    "nativeWidth": 4032,
+    "nativeHeight": 3024,
+    "webpSrcset": "/images/opt/orng-card-3-480.webp 480w, /images/opt/orng-card-3-800.webp 800w, /images/opt/orng-card-3-1200.webp 1200w, /images/opt/orng-card-3-1600.webp 1600w, /images/opt/orng-card-3-2400.webp 2400w, /images/opt/orng-card-3-3200.webp 3200w, /images/opt/orng-card-3-4032.webp 4032w"
+  },
+  "/images/builds/copper-front.jpg": {
+    "src": "/images/opt/copper-front-2560.jpg",
+    "original": "/images/builds/copper-front.jpg",
+    "width": 2560,
+    "height": 1920,
+    "nativeWidth": 4032,
+    "nativeHeight": 3024,
+    "webpSrcset": "/images/opt/copper-front-480.webp 480w, /images/opt/copper-front-800.webp 800w, /images/opt/copper-front-1200.webp 1200w, /images/opt/copper-front-1600.webp 1600w, /images/opt/copper-front-2400.webp 2400w, /images/opt/copper-front-3200.webp 3200w, /images/opt/copper-front-4032.webp 4032w"
+  },
+  "/images/builds/copper-garage.jpg": {
+    "src": "/images/opt/copper-garage-2560.jpg",
+    "original": "/images/builds/copper-garage.jpg",
+    "width": 2560,
+    "height": 1920,
+    "nativeWidth": 4032,
+    "nativeHeight": 3024,
+    "webpSrcset": "/images/opt/copper-garage-480.webp 480w, /images/opt/copper-garage-800.webp 800w, /images/opt/copper-garage-1200.webp 1200w, /images/opt/copper-garage-1600.webp 1600w, /images/opt/copper-garage-2400.webp 2400w, /images/opt/copper-garage-3200.webp 3200w, /images/opt/copper-garage-4032.webp 4032w"
+  },
+  "/images/builds/copper-qt.jpg": {
+    "src": "/images/opt/copper-qt-2560.jpg",
+    "original": "/images/builds/copper-qt.jpg",
+    "width": 2560,
+    "height": 1920,
+    "nativeWidth": 4032,
+    "nativeHeight": 3024,
+    "webpSrcset": "/images/opt/copper-qt-480.webp 480w, /images/opt/copper-qt-800.webp 800w, /images/opt/copper-qt-1200.webp 1200w, /images/opt/copper-qt-1600.webp 1600w, /images/opt/copper-qt-2400.webp 2400w, /images/opt/copper-qt-3200.webp 3200w, /images/opt/copper-qt-4032.webp 4032w"
+  },
+  "/images/builds/copper-rear.jpg": {
+    "src": "/images/opt/copper-rear-2560.jpg",
+    "original": "/images/builds/copper-rear.jpg",
+    "width": 2560,
+    "height": 1920,
+    "nativeWidth": 4032,
+    "nativeHeight": 3024,
+    "webpSrcset": "/images/opt/copper-rear-480.webp 480w, /images/opt/copper-rear-800.webp 800w, /images/opt/copper-rear-1200.webp 1200w, /images/opt/copper-rear-1600.webp 1600w, /images/opt/copper-rear-2400.webp 2400w, /images/opt/copper-rear-3200.webp 3200w, /images/opt/copper-rear-4032.webp 4032w"
+  },
+  "/images/builds/dejavu-card-3.jpg": {
+    "src": "/images/opt/dejavu-card-3-2560.jpg",
+    "original": "/images/builds/dejavu-card-3.jpg",
+    "width": 2560,
+    "height": 3413,
+    "nativeWidth": 4284,
+    "nativeHeight": 5712,
+    "webpSrcset": "/images/opt/dejavu-card-3-480.webp 480w, /images/opt/dejavu-card-3-800.webp 800w, /images/opt/dejavu-card-3-1200.webp 1200w, /images/opt/dejavu-card-3-1600.webp 1600w, /images/opt/dejavu-card-3-2400.webp 2400w, /images/opt/dejavu-card-3-3200.webp 3200w, /images/opt/dejavu-card-3-4284.webp 4284w"
+  },
+  "/images/builds/primer-sunset.jpg": {
+    "src": "/images/opt/primer-sunset-2560.jpg",
+    "original": "/images/builds/primer-sunset.jpg",
+    "width": 2560,
+    "height": 3413,
+    "nativeWidth": 4284,
+    "nativeHeight": 5712,
+    "webpSrcset": "/images/opt/primer-sunset-480.webp 480w, /images/opt/primer-sunset-800.webp 800w, /images/opt/primer-sunset-1200.webp 1200w, /images/opt/primer-sunset-1600.webp 1600w, /images/opt/primer-sunset-2400.webp 2400w, /images/opt/primer-sunset-3200.webp 3200w, /images/opt/primer-sunset-4284.webp 4284w"
+  },
+  "/images/builds/primer-side.jpg": {
+    "src": "/images/opt/primer-side-2560.jpg",
+    "original": "/images/builds/primer-side.jpg",
+    "width": 2560,
+    "height": 1920,
+    "nativeWidth": 4032,
+    "nativeHeight": 3024,
+    "webpSrcset": "/images/opt/primer-side-480.webp 480w, /images/opt/primer-side-800.webp 800w, /images/opt/primer-side-1200.webp 1200w, /images/opt/primer-side-1600.webp 1600w, /images/opt/primer-side-2400.webp 2400w, /images/opt/primer-side-3200.webp 3200w, /images/opt/primer-side-4032.webp 4032w"
+  },
+  "/images/builds/primer-golden.jpg": {
+    "src": "/images/opt/primer-golden-2560.jpg",
+    "original": "/images/builds/primer-golden.jpg",
+    "width": 2560,
+    "height": 3413,
+    "nativeWidth": 4284,
+    "nativeHeight": 5712,
+    "webpSrcset": "/images/opt/primer-golden-480.webp 480w, /images/opt/primer-golden-800.webp 800w, /images/opt/primer-golden-1200.webp 1200w, /images/opt/primer-golden-1600.webp 1600w, /images/opt/primer-golden-2400.webp 2400w, /images/opt/primer-golden-3200.webp 3200w, /images/opt/primer-golden-4284.webp 4284w"
+  },
+  "/images/builds/primer-trailer.png": {
+    "src": "/images/opt/primer-trailer-768.jpg",
+    "original": "/images/builds/primer-trailer.png",
+    "width": 768,
+    "height": 1024,
+    "nativeWidth": 768,
+    "nativeHeight": 1024,
+    "webpSrcset": "/images/opt/primer-trailer-480.webp 480w, /images/opt/primer-trailer-768.webp 768w"
+  },
+  "/images/builds/71-project.png": {
+    "src": "/images/opt/71-project-1536.jpg",
+    "original": "/images/builds/71-project.png",
+    "width": 1536,
+    "height": 1024,
+    "nativeWidth": 1536,
+    "nativeHeight": 1024,
+    "webpSrcset": "/images/opt/71-project-480.webp 480w, /images/opt/71-project-800.webp 800w, /images/opt/71-project-1200.webp 1200w, /images/opt/71-project-1536.webp 1536w"
+  },
+  "/images/shop/garage.jpg": {
+    "src": "/images/opt/garage-2400.jpg",
+    "original": "/images/shop/garage.jpg",
+    "width": 2400,
+    "height": 1350,
+    "nativeWidth": 2400,
+    "nativeHeight": 1350,
+    "webpSrcset": "/images/opt/garage-480.webp 480w, /images/opt/garage-800.webp 800w, /images/opt/garage-1200.webp 1200w, /images/opt/garage-1600.webp 1600w, /images/opt/garage-2400.webp 2400w"
+  },
+  "/images/parts/pdm-main-v2.png": {
+    "src": "/images/opt/pdm-main-v2-1992.jpg",
+    "original": "/images/parts/pdm-main-v2.png",
+    "width": 1992,
+    "height": 2576,
+    "nativeWidth": 1992,
+    "nativeHeight": 2576,
+    "webpSrcset": "/images/opt/pdm-main-v2-480.webp 480w, /images/opt/pdm-main-v2-800.webp 800w, /images/opt/pdm-main-v2-1200.webp 1200w, /images/opt/pdm-main-v2-1600.webp 1600w, /images/opt/pdm-main-v2-1992.webp 1992w"
+  },
+  "/images/parts/latch.png": {
+    "src": "/images/opt/latch-1024.jpg",
+    "original": "/images/parts/latch.png",
+    "width": 1024,
+    "height": 1024,
+    "nativeWidth": 1024,
+    "nativeHeight": 1024,
+    "webpSrcset": "/images/opt/latch-480.webp 480w, /images/opt/latch-800.webp 800w, /images/opt/latch-1024.webp 1024w"
+  },
+  "/images/parts/metal.jpg": {
+    "src": "/images/opt/metal-1600.jpg",
+    "original": "/images/parts/metal.jpg",
+    "width": 1600,
+    "height": 1067,
+    "nativeWidth": 1600,
+    "nativeHeight": 1067,
+    "webpSrcset": "/images/opt/metal-480.webp 480w, /images/opt/metal-800.webp 800w, /images/opt/metal-1200.webp 1200w, /images/opt/metal-1600.webp 1600w"
+  },
+  "/images/parts/billet.jpg": {
+    "src": "/images/opt/billet-1600.jpg",
+    "original": "/images/parts/billet.jpg",
+    "width": 1600,
+    "height": 1066,
+    "nativeWidth": 1600,
+    "nativeHeight": 1066,
+    "webpSrcset": "/images/opt/billet-480.webp 480w, /images/opt/billet-800.webp 800w, /images/opt/billet-1200.webp 1200w, /images/opt/billet-1600.webp 1600w"
+  },
+  "/images/merch/trucker-print.png": {
+    "src": "/images/opt/trucker-print-1024.jpg",
+    "original": "/images/merch/trucker-print.png",
+    "width": 1024,
+    "height": 1024,
+    "nativeWidth": 1024,
+    "nativeHeight": 1024,
+    "webpSrcset": "/images/opt/trucker-print-480.webp 480w, /images/opt/trucker-print-800.webp 800w, /images/opt/trucker-print-1024.webp 1024w"
+  },
+  "/images/merch/tee-c10.png": {
+    "src": "/images/opt/tee-c10-1024.jpg",
+    "original": "/images/merch/tee-c10.png",
+    "width": 1024,
+    "height": 1024,
+    "nativeWidth": 1024,
+    "nativeHeight": 1024,
+    "webpSrcset": "/images/opt/tee-c10-480.webp 480w, /images/opt/tee-c10-800.webp 800w, /images/opt/tee-c10-1024.webp 1024w"
+  },
+  "/images/merch/hoodie-original.png": {
+    "src": "/images/opt/hoodie-original-1024.jpg",
+    "original": "/images/merch/hoodie-original.png",
+    "width": 1024,
+    "height": 1024,
+    "nativeWidth": 1024,
+    "nativeHeight": 1024,
+    "webpSrcset": "/images/opt/hoodie-original-480.webp 480w, /images/opt/hoodie-original-800.webp 800w, /images/opt/hoodie-original-1024.webp 1024w"
+  },
+  "/images/merch/tech-tee.png": {
+    "src": "/images/opt/tech-tee-1024.jpg",
+    "original": "/images/merch/tech-tee.png",
+    "width": 1024,
+    "height": 1024,
+    "nativeWidth": 1024,
+    "nativeHeight": 1024,
+    "webpSrcset": "/images/opt/tech-tee-480.webp 480w, /images/opt/tech-tee-800.webp 800w, /images/opt/tech-tee-1024.webp 1024w"
+  },
+  "/images/merch/tech-sweatshirt.png": {
+    "src": "/images/opt/tech-sweatshirt-1024.jpg",
+    "original": "/images/merch/tech-sweatshirt.png",
+    "width": 1024,
+    "height": 1024,
+    "nativeWidth": 1024,
+    "nativeHeight": 1024,
+    "webpSrcset": "/images/opt/tech-sweatshirt-480.webp 480w, /images/opt/tech-sweatshirt-800.webp 800w, /images/opt/tech-sweatshirt-1024.webp 1024w"
+  },
+  "/images/builds/orng-hero-3.jpg": {
+    "src": "/images/opt/orng-hero-3-2560.jpg",
+    "original": "/images/builds/orng-hero-3.jpg",
+    "width": 2560,
+    "height": 1920,
+    "nativeWidth": 4032,
+    "nativeHeight": 3024,
+    "webpSrcset": "/images/opt/orng-hero-3-480.webp 480w, /images/opt/orng-hero-3-800.webp 800w, /images/opt/orng-hero-3-1200.webp 1200w, /images/opt/orng-hero-3-1600.webp 1600w, /images/opt/orng-hero-3-2400.webp 2400w, /images/opt/orng-hero-3-3200.webp 3200w, /images/opt/orng-hero-3-4032.webp 4032w"
+  }
+}

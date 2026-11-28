@@ -8,3 +8,9 @@ node_modules/
 *.log
 print/*.ttf
 
+
+# Generated responsive image derivatives (npm run optimize-images / prebuild)
+public/images/opt/
+
+dist/images/opt/
+

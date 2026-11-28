@@ -1,0 +1,48 @@
+---
+import manifest from "../data/image-manifest.json";
+
+type Kind = "card" | "hero" | "banner" | "gallery";
+
+interface Props {
+  src: string;
+  alt: string;
+  kind?: Kind;
+  loading?: "lazy" | "eager";
+  fetchpriority?: "high" | "low" | "auto";
+}
+
+const { src, alt, kind = "card", loading = "lazy", fetchpriority } = Astro.props;
+const entry = (
+  manifest as Record<
+    string,
+    { src: string; width: number; height: number; webpSrcset: string }
+  >
+)[src];
+
+const sizes = {
+  banner: "100vw",
+  hero: "(max-width: 900px) calc(100vw - 2.2rem), min(720px, 55vw)",
+  gallery: "(max-width: 900px) calc(100vw - 2.2rem), 50vw",
+  card: "(max-width: 900px) calc(100vw - 2.2rem), (max-width: 1280px) 30vw, 413px",
+}[kind];
+---
+
+{
+  entry ? (
+    <picture>
+      <source type="image/webp" srcset={entry.webpSrcset} sizes={sizes} />
+      <img
+        src={entry.src}
+        width={entry.width}
+        height={entry.height}
+        alt={alt}
+        loading={loading}
+        decoding="async"
+        sizes={sizes}
+        fetchpriority={fetchpriority}
+      />
+    </picture>
+  ) : (
+    <img src={src} alt={alt} loading={loading} decoding="async" fetchpriority={fetchpriority} />
+  )
+}

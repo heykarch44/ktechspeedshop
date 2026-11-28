@@ -220,11 +220,15 @@ h2,
   overflow: hidden;
 }
 
+.hero picture,
 .hero img {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
+  display: block;
+}
+.hero img {
   object-fit: cover;
   object-position: 42% 55%;
 }
@@ -345,6 +349,15 @@ h2,
   grid-template-columns: 1fr 1fr 1fr;
 }
 
+.photo-grid picture {
+  display: block;
+  width: 100%;
+}
+.photo-grid img {
+  width: 100%;
+  height: auto;
+}
+
 .card {
   position: relative;
   display: block;
@@ -353,12 +366,16 @@ h2,
   background: var(--bg-3);
 }
 
+.card picture,
 .card img {
   width: 100%;
   height: 100%;
+  min-height: 22rem;
+  display: block;
+}
+.card img {
   object-fit: cover;
   object-position: 50% 55%;
-  min-height: 22rem;
   transition: transform 0.6s ease;
 }
 
@@ -418,11 +435,21 @@ h2,
   border: 1px solid var(--line);
 }
 
+.product picture,
 .product img {
   width: 100%;
   aspect-ratio: 1;
-  object-fit: cover;
   background: #111;
+}
+.product picture {
+  display: block;
+  overflow: hidden;
+}
+.product picture img,
+.product img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .product-body {
@@ -507,10 +534,18 @@ h2,
   align-items: center;
 }
 
+.split picture {
+  display: block;
+  width: 100%;
+  background: #111;
+}
 .split img {
   width: 100%;
-  height: 34rem;
-  object-fit: cover;
+  height: auto;
+  max-height: 44rem;
+  object-fit: contain;
+  object-position: center;
+  background: #111;
 }
 
 .ig-band {
@@ -875,7 +910,6 @@ h2,
 
   .card,
   .card img,
-  .split img,
   .ig-band img {
     min-height: 18rem;
     height: 18rem;

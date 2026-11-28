@@ -3,6 +3,7 @@ import Base from "../../layouts/Base.astro";
 import Header from "../../components/Header.astro";
 import Footer from "../../components/Footer.astro";
 import { builds, getBuild } from "../../data/catalog";
+import ProductImage from "../../components/ProductImage.astro";
 
 export function getStaticPaths() {
   return builds.map((build) => ({ params: { slug: build.slug } }));
@@ -21,7 +22,7 @@ if (!build) throw new Error("Missing build");
   <Header />
   <main id="main">
     <section class="hero" style="min-height:78svh">
-      <img src={build.cover} alt={`${build.year} Chevrolet ${build.model} ${build.nickname}`} width="2400" height="1350" />
+      <ProductImage src={build.cover} alt={`${build.year} Chevrolet ${build.model} ${build.nickname}`} kind="banner" loading="eager" fetchpriority="high" />
       <div class="hero-copy">
         <span class="kicker">{build.eyebrow ?? `${build.year} · ${build.status.replace("-", " ")}`}</span>
         <h1>{build.title}</h1>
@@ -57,7 +58,7 @@ if (!build) throw new Error("Missing build");
         <section class="section" style="padding-top:0">
           <div class="wrap photo-grid">
             {build.gallery.slice(1).map((src) => (
-              <img src={src} alt={`${build.title} detail`} width="1600" height="1000" loading="lazy" />
+              <ProductImage src={src} alt={`${build.title} detail`} kind="gallery" loading="lazy" />
             ))}
           </div>
         </section>

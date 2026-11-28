@@ -3,11 +3,12 @@ import Base from "../../layouts/Base.astro";
 import Header from "../../components/Header.astro";
 import Footer from "../../components/Footer.astro";
 import { visibleParts } from "../../data/catalog";
+import ProductImage from "../../components/ProductImage.astro";
 ---
 
 <Base
   title="C10 Custom Parts"
-  description="Shop-made Chevrolet C10 parts from K-TECH Speedshop, including the K-TECH PDM and LS swap crossmembers for 67–72 and squarebody trucks."
+  description="Shop-made Chevrolet C10 parts from K-TECH Speedshop, including the K-TECH PDM and Full Drop Crossmember for 67–72 and squarebody trucks."
   image="/images/parts/pdm-main-v2.png"
 >
   <Header />
@@ -22,7 +23,7 @@ import { visibleParts } from "../../data/catalog";
       {
         visibleParts.map((item) => (
           <a class="product" href={`/parts/${item.slug}`}>
-            <img src={item.cover} alt={`${item.title} C10 part`} width="800" height="800" loading="lazy" />
+            <ProductImage src={item.cover} alt={`${item.title} C10 part`} kind="card" loading="lazy" />
             <div class="product-body">
               {item.status === "coming-soon" && <span class="kicker">Coming soon</span>}
               <h3>{item.title}</h3>

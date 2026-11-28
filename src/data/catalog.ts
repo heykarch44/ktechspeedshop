@@ -142,13 +142,13 @@ export const builds: Build[] = [
     nickname: "ORNG",
     status: "sold",
     eyebrow: "1985 · complete · sold",
-    cover: "/images/builds/orng-card-3.png",
+    cover: "/images/builds/orng-card-3.jpg",
     gallery: [
-      "/images/builds/orng-card-3.png",
-      "/images/builds/copper-front.png",
-      "/images/builds/copper-garage.png",
-      "/images/builds/copper-qt.png",
-      "/images/builds/copper-rear.png",
+      "/images/builds/orng-card-3.jpg",
+      "/images/builds/copper-front.jpg",
+      "/images/builds/copper-garage.jpg",
+      "/images/builds/copper-qt.jpg",
+      "/images/builds/copper-rear.jpg",
     ],
     summary:
       "1985 squarebody. Full custom chassis, supercharged 700hp LS3. Sold.",
@@ -174,12 +174,12 @@ export const builds: Build[] = [
     nickname: "DejaVu",
     status: "in-build",
     eyebrow: "1987 · in build",
-    cover: "/images/builds/dejavu-card-3.png",
+    cover: "/images/builds/dejavu-card-3.jpg",
     gallery: [
-      "/images/builds/dejavu-card-3.png",
-      "/images/builds/primer-sunset.png",
-      "/images/builds/primer-side.png",
-      "/images/builds/primer-golden.png",
+      "/images/builds/dejavu-card-3.jpg",
+      "/images/builds/primer-sunset.jpg",
+      "/images/builds/primer-side.jpg",
+      "/images/builds/primer-golden.jpg",
       "/images/builds/primer-trailer.png",
     ],
     summary:
@@ -229,7 +229,7 @@ export const listings: SaleListing[] = [
     price: "$ DM for Price",
     status: "available",
     eyebrow: "1987 · in build",
-    cover: "/images/builds/dejavu-card-3.png",
+    cover: "/images/builds/dejavu-card-3.jpg",
     summary:
       "1987 squarebody in primer. LS 6.0, bagged, 4-link, 24\" UsMags.",
     details:
@@ -251,7 +251,7 @@ export const listings: SaleListing[] = [
     status: "sold",
     ghostPrice: true,
     eyebrow: "1985 · complete · sold",
-    cover: "/images/builds/orng-card-3.png",
+    cover: "/images/builds/orng-card-3.jpg",
     summary:
       "1985 squarebody. Full custom chassis, supercharged 700hp LS3. Sold.",
     details:
@@ -326,15 +326,15 @@ export const parts: Part[] = [
     hidden: true,
   },
   {
-    slug: "ls-swap-crossmember",
-    title: "C10 LS swap crossmember",
+    slug: "full-drop-crossmember",
+    title: "Full Drop Crossmember",
     price: "Coming soon",
     fits: "60–72 and 73–87 C10",
     cover: "/images/builds/engine-bay-ls.png",
     summary:
-      "Crossmember and mount package for an LS that sits where it should.",
+      "Full Drop Crossmember and mount package for an LS that sits where it should.",
     details:
-      "Coming soon. This is the mount package we use on shop LS swaps, not a mystery Amazon crossmember. Email the shop with your year, trans, and oil pan if you want to be notified when it is available.",
+      "Coming soon. The Full Drop Crossmember is the mount package we use on shop LS swaps, not a mystery Amazon crossmember. Email the shop with your year, trans, and oil pan if you want to be notified when it is available.",
     status: "coming-soon",
   },
   {

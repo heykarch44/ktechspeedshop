@@ -11,7 +11,7 @@ export const site = {
   instagramUrl: "https://instagram.com/ktechspeedshop",
   locationName: "",
   address: "",
-  ogImage: "/images/builds/orng-hero-3.png",
+  ogImage: "/images/builds/orng-hero-3.jpg",
 };
 
 export const nav = [
